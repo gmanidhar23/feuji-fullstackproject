@@ -1,3 +1,5 @@
+walkthrough the project (Recording) - https://www.loom.com/share/7bd6404a2ce443dc9b1e40760a873dfe
+
 # HealthConnect — Smart Healthcare Connector Platform
 
 A bidirectional Provider ↔ Payer prior-authorization workflow platform built with
